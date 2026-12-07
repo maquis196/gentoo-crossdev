@@ -8,8 +8,7 @@ COPY --from=portage /var/db/repos/gentoo /var/db/repos/gentoo
 RUN echo -e '\n\
 # custom\n\
 MAKEOPTS="-j10"\n\
-EMERGE_DEFAULT_OPTS="${EMERGE_DEFAULT_OPTS} --jobs=10 --load-average=8"\n\
-GENTOO_MIRRORS="https://mirror.bytemark.co.uk/gentoo/"' >> /etc/portage/make.conf && \
+EMERGE_DEFAULT_OPTS="${EMERGE_DEFAULT_OPTS} --jobs=10 --load-average=8"' >> /etc/portage/make.conf && \
 # install crossdev and distcc
 	emerge --quiet	app-editors/vim \
 			sys-devel/crossdev \
